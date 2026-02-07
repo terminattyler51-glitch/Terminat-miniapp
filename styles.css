@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #101820, #182737);
+  color: #fff;
+}
+
+header {
+  background-color: #0b1e2d;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #ffd700;
+}
+
+header img {
+  height: 60px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.timeframe-selector {
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #223344;
+  border-radius: 8px;
+}
+
+.timeframe-selector label {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+select {
+  padding: 6px;
+  background-color: #fff;
+  color: #000;
+  border-radius: 5px;
+  border: none;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section h2 {
+  color: #ffd700;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.market-box {
+  background-color: #2a3b4d;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.market-box:hover {
+  transform: scale(1.03);
+  background-color: #34485e;
+}
+
+footer {
+  background-color: #0b1e2d;
+  padding: 20px;
+  text-align: center;
+  color: #aaa;
+}
+
+.motivation {
+  margin-top: 20px;
+  font-style: italic;
+  color: #aaccff;
+}
